@@ -9,7 +9,7 @@ e construir um portfólio. A ideia surgiu do contato com o setor de
 estacionamentos desde cedo como usuário, sempre senti falta de sistemas mais 
 completos e organizados, o que me motivou a desenvolver o meu próprio.
 
-## 🚧 Etapa Atual: 1ª Etapa
+## 1ª Etapa
 
 ### Funcionalidades
 
