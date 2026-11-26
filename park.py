@@ -1,4 +1,4 @@
-from datetime import datetime
+from datetime import datetime , timedelta
 from time import sleep
 from openpyxl import Workbook, load_workbook 
 import emoji
@@ -146,8 +146,12 @@ while True:
       hora_s=input('Horario de saída (HH:MM): ')
       hora_saida= datetime.combine(datetime.today(),datetime.strptime(hora_s, '%H:%M').time())
       hora_e= carro_encontrado['HORA_E']
+            
+      if hora_saida < hora_e:
+        hora_saida = hora_saida + timedelta(days=1)
 
       hora_f= hora_saida - hora_e
+
       hora_t= hora_f.total_seconds() /3600
 
       if carro_encontrado['TIPO'] == 'M':
