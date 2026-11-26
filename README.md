@@ -16,7 +16,7 @@ completos e organizados, o que me motivou a desenvolver o meu próprio.
 - Cadastro de veículos (placa, modelo, marca e cor)
 - Cálculo de cobrança rotativa:
   - Até 1 hora: R$ 10,00
-  - Até 2 horas: 17,99
+  - Até 2 horas: 17,00
   - Até 3 horas: R$ 22,00
   - Hora adicional: + R$ 5,00
 - Identificação de mensalistas com isenção de tarifa por hora:
